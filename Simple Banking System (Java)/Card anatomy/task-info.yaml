@@ -1,0 +1,17 @@
+type: edu
+files:
+  - name: src/banking/Main.java
+    visible: true
+    learner_created: false
+  - name: test/SimpleBankSystemTest.java
+    visible: false
+    learner_created: false
+  - name: src/banking/Menu.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/93/stages/515/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 23 Oct 2025 05:52:17 UTC"
+record: 1
